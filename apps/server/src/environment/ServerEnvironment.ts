@@ -312,7 +312,8 @@ export const make = Effect.gen(function* () {
       shellThreadFamilies: true,
       shellOlderSettled: true,
       htmlPreviewTheme: true,
-      agentFeedback: true,
+      // Feedback reports had no destination but T3 ingest, which this fork removed.
+      agentFeedback: false,
     },
   };
 
