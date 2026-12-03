@@ -475,8 +475,8 @@ const config: ExpoConfig = {
     EXPO_PUBLIC_CLERK_GOOGLE_ANDROID_CLIENT_ID: repoEnv.EXPO_PUBLIC_CLERK_GOOGLE_ANDROID_CLIENT_ID,
     EXPO_PUBLIC_CLERK_GOOGLE_IOS_URL_SCHEME: repoEnv.EXPO_PUBLIC_CLERK_GOOGLE_IOS_URL_SCHEME,
     eas: {
-      // expo-observe's Android module throws at startup without a project id; the nil UUID keeps it
-      // inert. Set T3CODE_EAS_PROJECT_ID to your own EAS project to build with EAS.
+      // expo-observe's Android module throws at startup without a project id. With a relay, reports
+      // carry this id in their path. Set T3CODE_EAS_PROJECT_ID to your own EAS project to build with EAS.
       projectId: repoEnv.T3CODE_EAS_PROJECT_ID?.trim() || "00000000-0000-0000-0000-000000000000",
       observe: { endpointUrl: observeEndpointUrl },
     },
