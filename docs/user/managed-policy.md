@@ -88,8 +88,7 @@ Key constraints:
           "environment": [{ "name": "CLAUDE_CODE_USE_BEDROCK", "value": "1" }]
         }
       }
-    },
-    "updates": { "mode": "auto", "feedUrl": "https://updates.example.com/t3code/" }
+    }
   }
 }
 ```
@@ -122,9 +121,7 @@ When `maxRuntimeMode` is set, users cannot modify provider launch settings (`bin
 
 ### Updates
 
-- `mode`: `"auto"` or `"off"` (when updates are managed externally).
-- `feedUrl`: Custom update mirror matching GitHub Release layout (`latest*.yml` and installers at root; `t3-*` archives and `SHA256SUMS` under `v<version>/`).
-- `allowNightly: false`: Disables the nightly channel.
+This build never checks for or installs updates, so the `updates` section has no effect. It is still accepted so existing policies load, and `feedUrl` must still be an `https` URL.
 
 ## What a policy does not cover
 

@@ -48,13 +48,7 @@ export interface ConnectionDiagnosisInput {
 
 interface Located {
   readonly hop: ConnectionHop;
-  readonly cause:
-    | ConnectionFailureCause
-    | "offline"
-    | "outdated"
-    | "released"
-    | "session_pending"
-    | null;
+  readonly cause: ConnectionFailureCause | "offline" | "released" | "session_pending" | null;
   /** The failure named no hop, so the hops before this one were never probed. */
   readonly guessed?: true;
 }
@@ -68,9 +62,6 @@ function locate(input: ConnectionDiagnosisInput): Located | null {
   const failure = input.state.lastFailure;
   if (input.state.network === "offline" || input.state.phase === "offline") {
     return { hop: "device", cause: "offline" };
-  }
-  if (failure?._tag === "ConnectionBlockedError" && failure.serverUpdateRequired) {
-    return { hop: "server", cause: "outdated" };
   }
   if (failure?.reason === "session-pending") {
     return { hop: "device", cause: "session_pending" };
@@ -110,8 +101,6 @@ function headline(
       return resolve(msg("This device is still loading its T3 Connect sign-in"));
     case "approval_pending":
       return resolve(msg`${{ host }} is waiting for someone to approve this device`);
-    case "outdated":
-      return resolve(msg`${{ host }} runs an older T3 Code`);
     case "clock_skew":
       return resolve(msg("This device's clock is off"));
     case "not_linked":
@@ -195,8 +184,6 @@ function steps(
         ),
       ];
     }
-    case "outdated":
-      return [resolve(msg`Update T3 Code on ${{ host }}.`)];
     case "clock_skew":
       return [
         resolve(
@@ -286,8 +273,6 @@ function helpSection(
   switch (located.cause) {
     case "offline":
       return "this-device-cant-reach-t3-connect";
-    case "outdated":
-      return "the-host-runs-an-older-t3-code";
     case "clock_skew":
       return "the-clock-is-off";
     case "session_pending":
