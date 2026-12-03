@@ -8,6 +8,18 @@ afterEach(() => {
 });
 
 describe("hasCloudPublicConfig", () => {
+  it("stays off without a configured relay and Clerk instance", () => {
+    for (const name of [
+      "VITE_CLERK_PUBLISHABLE_KEY",
+      "VITE_CLERK_JWT_TEMPLATE",
+      "VITE_T3CODE_RELAY_URL",
+    ]) {
+      vi.stubEnv(name, "");
+    }
+
+    expect(hasCloudPublicConfig()).toBe(false);
+  });
+
   it("rejects an insecure relay URL", () => {
     vi.stubEnv("VITE_CLERK_PUBLISHABLE_KEY", "pk_test_example");
     vi.stubEnv("VITE_CLERK_JWT_TEMPLATE", "t3-relay");

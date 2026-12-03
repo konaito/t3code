@@ -3,10 +3,28 @@ import * as ConfigProvider from "effect/ConfigProvider";
 import * as Effect from "effect/Effect";
 import * as Result from "effect/Result";
 
-import { hostedAppUrlConfig, makeCloudCliOAuthConfig, makeRelayUrlConfig } from "./publicConfig.ts";
+import {
+  hostedAppUrlConfig,
+  makeCloudCliOAuthConfig,
+  makeRelayUrlConfig,
+  relayUrlConfig,
+} from "./publicConfig.ts";
 
 const provideEnv = (env: Readonly<Record<string, string>>) =>
   Effect.provide(ConfigProvider.layer(ConfigProvider.fromEnv({ env })));
+
+it.effect("has no relay, Clerk, or hosted app to fall back to when unset", () =>
+  Effect.gen(function* () {
+    const unset = { T3CODE_TEST_UNRELATED: "1" };
+    assert.isTrue(Result.isFailure(yield* relayUrlConfig.pipe(provideEnv(unset), Effect.result)));
+    assert.isTrue(
+      Result.isFailure(yield* makeCloudCliOAuthConfig().pipe(provideEnv(unset), Effect.result)),
+    );
+    assert.isTrue(
+      Result.isFailure(yield* hostedAppUrlConfig.pipe(provideEnv(unset), Effect.result)),
+    );
+  }),
+);
 
 it.effect("rejects an insecure runtime relay URL override", () =>
   makeRelayUrlConfig("https://embedded.example.test").pipe(
