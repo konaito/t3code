@@ -467,7 +467,7 @@ it.layer(NodeServices.layer)("ManagedPolicy.load", (it) => {
   );
 
   it.effect(
-    "tells clients how updates are managed and refuses an update feed it cannot trust",
+    "still loads an update policy, tells clients nothing about it, and refuses malformed ones",
     () =>
       Effect.gen(function* () {
         const base = { schemaVersion: 1, organization: "Example Corp" };
@@ -477,8 +477,7 @@ it.layer(NodeServices.layer)("ManagedPolicy.load", (it) => {
           allowNightly: false,
         };
         const policy = yield* loadFrom(JSON.stringify({ ...base, limits: { updates } }));
-        const { feedUrl: _feedUrl, ...clientUpdates } = updates;
-        assert.deepEqual(policy.summary?.limits, { updates: clientUpdates });
+        assert.deepEqual(policy.summary?.limits, {});
         for (const invalid of [
           { mode: "auto", feedUrl: "http://updates.example/t3" },
           { mode: "manual" },

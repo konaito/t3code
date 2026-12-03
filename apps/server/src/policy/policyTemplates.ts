@@ -152,7 +152,7 @@ const policies = (): ReadonlyArray<Policy> => [
   {
     id: "Updates",
     title: "Updates",
-    help: "Off stops T3 Code from checking for updates, for machines that receive T3 Code through device management.\n\nA feed URL makes the desktop app update from your own mirror of the release feed instead of GitHub; it must be https. Unchecking nightly makes the nightly channel unavailable.\n\nDisabled or Not Configured: no restriction.",
+    help: "No effect: this build never checks for or installs updates. Kept so existing policies still load; the feed URL must still be https.\n\nDisabled or Not Configured: no restriction.",
     elements: [
       {
         kind: "enum",
