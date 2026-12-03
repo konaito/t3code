@@ -5771,7 +5771,6 @@
   "53bd5713144c647c": "Branch base",
   "1a1bbef01a4c2aaf": "Destino",
   "b6d8055f0ebe5dbc": "Armazenamento do cliente",
-  "eca8f0f5e82dca02": "Diagnóstico",
   "fc4d22d805be5987": "Conta",
   "52057c74d550af7f": "Licenças de código aberto",
   "91f39260b17d267c": "Aviso de licença",
@@ -7218,9 +7217,6 @@
       "t": "s"
     }
   },
-  "b769ecfb64585798": "Relatórios de falhas",
-  "dc7bb245682702c3": "Enviar relatórios de falhas",
-  "58df920ec2681250": "Quando o app falha ou encontra um erro, ele envia a mensagem de erro, o stack trace, a versão do app e o modelo e a versão do sistema do dispositivo à equipe do T3 Code. Cada inicialização também envia os tempos de inicialização. Os relatórios levam um ID aleatório desta instalação.",
   "1dd993097b000338": "Não foi possível exibir o diff",
   "9f5803fbf9c4c9f2": "Tente carregar a visualização do diff novamente.",
   "6303d25312581389": "Tentar o diff novamente",
@@ -10362,7 +10358,6 @@
   "231fe0fdc5cf87a1": "reiniciar",
   "75ae5b22718a4133": "gerenciar ambientes",
   "45f8a509e1694a73": "versão",
-  "1cccc8d7714fb9e6": "diagnóstico",
   "6242a11a71a13faf": "armazenamento do cliente",
   "4f9fe492d32c6974": "cache",
   "73672a131f583005": "jurídico",

@@ -5659,7 +5659,6 @@
   "53bd5713144c647c": "Base branch",
   "1a1bbef01a4c2aaf": "Destination",
   "b6d8055f0ebe5dbc": "Client Storage",
-  "eca8f0f5e82dca02": "Diagnostics",
   "fc4d22d805be5987": "Account",
   "52057c74d550af7f": "Open source licenses",
   "91f39260b17d267c": "License notice",
@@ -7075,9 +7074,6 @@
       "t": "s"
     }
   },
-  "b769ecfb64585798": "Crash reports",
-  "dc7bb245682702c3": "Send crash reports",
-  "58df920ec2681250": "When the app crashes or hits an error, it sends the error message, the stack trace, the app version, and the device model and OS version to the T3 Code team. Each launch also sends startup timings. Reports carry a random ID for this install.",
   "1dd993097b000338": "Could not display diff",
   "9f5803fbf9c4c9f2": "Try loading the diff view again.",
   "6303d25312581389": "Retry diff",
@@ -10184,7 +10180,6 @@
   "231fe0fdc5cf87a1": "restart",
   "75ae5b22718a4133": "manage environments",
   "45f8a509e1694a73": "version",
-  "1cccc8d7714fb9e6": "diagnostics",
   "6242a11a71a13faf": "client storage",
   "4f9fe492d32c6974": "cache",
   "73672a131f583005": "legal",

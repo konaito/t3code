@@ -7,7 +7,6 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { AppText as Text } from "../../components/ui/AppText";
 import { SymbolView } from "../../components/ui/AppSymbol";
-import { crashReportingAvailable } from "../observability/observe";
 import { SettingsRow } from "./components/SettingsRow";
 import { SettingsSection } from "./components/SettingsSection";
 import { SettingsScreen } from "./components/SettingsScreen";
@@ -45,9 +44,6 @@ function AppSettingsSection() {
   return (
     <SettingsSection title={gt({ context: "settings section about this mobile app" })`App`}>
       <SettingsRow icon="internaldrive" label={gt`Client Storage`} target="SettingsClientStorage" />
-      {crashReportingAvailable ? (
-        <SettingsRow icon="stethoscope" label={gt`Diagnostics`} target="SettingsDiagnostics" />
-      ) : null}
       <SettingsRow
         icon="doc.on.doc"
         label={gt`Open source licenses`}

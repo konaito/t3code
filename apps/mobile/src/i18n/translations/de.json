@@ -5827,7 +5827,6 @@
   "53bd5713144c647c": "Basis-Branch",
   "1a1bbef01a4c2aaf": "Ziel",
   "b6d8055f0ebe5dbc": "Client-Speicher",
-  "eca8f0f5e82dca02": "Diagnose",
   "fc4d22d805be5987": "Konto",
   "52057c74d550af7f": "Open-Source-Lizenzen",
   "91f39260b17d267c": "Lizenzhinweis",
@@ -7289,9 +7288,6 @@
       "t": "s"
     }
   },
-  "b769ecfb64585798": "Absturzberichte",
-  "dc7bb245682702c3": "Absturzberichte senden",
-  "58df920ec2681250": "Wenn die App abstürzt oder auf einen Fehler stößt, sendet sie die Fehlermeldung, den Stacktrace, die App-Version sowie Gerätemodell und Betriebssystemversion an das T3-Code-Team. Jeder Start sendet außerdem Startzeiten. Berichte tragen eine zufällige ID für diese Installation.",
   "1dd993097b000338": "Diff konnte nicht angezeigt werden",
   "9f5803fbf9c4c9f2": "Versuch, die Diff-Ansicht erneut zu laden.",
   "6303d25312581389": "Diff erneut laden",
@@ -10386,7 +10382,6 @@
   "231fe0fdc5cf87a1": "neustart",
   "75ae5b22718a4133": "umgebungen verwalten",
   "45f8a509e1694a73": "version",
-  "1cccc8d7714fb9e6": "diagnose",
   "6242a11a71a13faf": "client-speicher",
   "4f9fe492d32c6974": "cache",
   "73672a131f583005": "rechtliches",

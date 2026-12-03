@@ -5771,7 +5771,6 @@
   "53bd5713144c647c": "Rama base",
   "1a1bbef01a4c2aaf": "Destino",
   "b6d8055f0ebe5dbc": "Almacenamiento del cliente",
-  "eca8f0f5e82dca02": "Diagnóstico",
   "fc4d22d805be5987": "Cuenta",
   "52057c74d550af7f": "Licencias de código abierto",
   "91f39260b17d267c": "Aviso de licencia",
@@ -7228,9 +7227,6 @@
       "t": "s"
     }
   },
-  "b769ecfb64585798": "Informes de fallos",
-  "dc7bb245682702c3": "Enviar informes de fallos",
-  "58df920ec2681250": "Cuando la app falla o encuentra un error, envía al equipo de T3 Code el mensaje de error, la traza de la pila, la versión de la app y el modelo y la versión del sistema del dispositivo. Cada inicio también envía tiempos de arranque. Los informes llevan un ID aleatorio para esta instalación.",
   "1dd993097b000338": "No se pudo mostrar el diff",
   "9f5803fbf9c4c9f2": "Prueba a cargar de nuevo la vista del diff.",
   "6303d25312581389": "Reintentar diff",
@@ -10371,7 +10367,6 @@
   "231fe0fdc5cf87a1": "reiniciar",
   "75ae5b22718a4133": "gestionar entornos",
   "45f8a509e1694a73": "versión",
-  "1cccc8d7714fb9e6": "diagnóstico",
   "6242a11a71a13faf": "almacenamiento del cliente",
   "4f9fe492d32c6974": "caché",
   "73672a131f583005": "legal",
