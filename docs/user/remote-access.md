@@ -4,7 +4,7 @@ Drive T3 Code from your phone, browser, or another desktop app while your agents
 
 ## T3 Connect (recommended)
 
-T3 Connect links your host to your other devices without router port-forwarding. This build ships without a T3 Connect service: it works only after you deploy your own relay (`infra/relay`) and Clerk instance and build with `T3CODE_RELAY_URL` and the `T3CODE_CLERK_*` values (see `.env.example`). Without them, Connect stays unavailable.
+T3 Connect links your host to your other devices without router port-forwarding. This build ships without a T3 Connect service: it needs your own relay (`infra/relay`) and Clerk instance, and a build made with `T3CODE_RELAY_URL` and the `T3CODE_CLERK_*` values (see `.env.example`). Without them, Connect stays unavailable.
 
 - **Desktop host**: Open **Settings → Sharing & access**, sign in, and turn on **T3 Connect** (note: closing the desktop app's last window stops its local server—use the [background service](./background-service.md) for unattended access).
 - **CLI / headless host**: Run `t3 up` (or `t3 connect` / `t3 up --connect --lan --yes` for non-interactive scripts) and complete the printed sign-in link on any device. Check status with `t3 status [--json]`.
