@@ -16,11 +16,6 @@
   "ece7c59acc26a52f": "Resolviendo deltas",
   "72ff7998c0bc5796": "Haciendo checkout de archivos",
   "f999afca00c8768e": "Detenido",
-  "1c0b60942485e277": [["organization"], " gestiona las actualizaciones de T3 Code."],
-  "3790963245580be2": [
-    ["organization"],
-    " gestiona las actualizaciones de T3 Code. Solo se pueden instalar versiones estables."
-  ],
   "78f24f0bffc911e5": [["organization"], " limita los hilos a Supervisado."],
   "3d01047596ba4f86": [["organization"], " limita los hilos a Aceptar ediciones automáticamente."],
   "82c17aed007413e9": [["organization"], " limita los hilos a Automático."],
@@ -2620,7 +2615,6 @@
   "061db4286660c980": "Este dispositivo no tiene conexión",
   "7ada273df5553bca": "Este dispositivo aún está cargando su inicio de sesión de T3 Connect",
   "bc1e9f13486ec3a5": [["host"], " está esperando a que alguien apruebe este dispositivo"],
-  "48914c27b7c236c1": [["host"], " ejecuta una versión antigua de T3 Code"],
   "1264a8595d7f54c0": "El reloj de este dispositivo no está en hora",
   "7f1fbbeca06af652": [["host"], " no está vinculado a tu cuenta de T3 Connect"],
   "a74cb03733de05dd": "T3 Connect devolvió un error",
@@ -2667,7 +2661,6 @@
     ["host"],
     "."
   ],
-  "2cdb53a074eaf3e2": ["Actualiza T3 Code en ", ["host"], "."],
   "1bac9f2b328d0f1a": [
     "Activa la fecha y hora automáticas en este dispositivo y en ",
     ["host"],
@@ -2765,12 +2758,6 @@
   "78b74c9039fcde9a": "Solo se pueden editar los entornos bearer guardados.",
   "3aebd53b885b54da": "La credencial bearer guardada no está disponible.",
   "91944040850cf263": "La etiqueta del entorno no puede estar vacía.",
-  "b621c5f18bf15dbe": [
-    "Actualiza T3 Code en ",
-    ["host"],
-    " manualmente; no puede actualizarse solo."
-  ],
-  "eb5348123c451d7e": [["host"], " no volvió con una versión compatible de T3 Code."],
   "967e098b5f1cd486": "Disponible",
   "7ca97056e5a14fad": "Sin conexión",
   "e5178e2feb17b236": "Conectando...",
@@ -3316,61 +3303,6 @@
   "bc5b3e98befaf0e5": ["El entorno ", ["environmentId"], " está sin conexión."],
   "a73d2c3ed489108b": ["El entorno ", ["environmentId"], " está bloqueado."],
   "c1600e511e771dce": ["El entorno ", ["environmentId"], " no está conectado."],
-  "90164b8a5bf68c9f": [
-    "No se pudo confirmar que el servidor se reanudara en t3@",
-    ["version"],
-    ". Vuelve a conectar para comprobar el resultado de la actualización."
-  ],
-  "0c081aa150cccda2": [
-    "La actualización a t3@",
-    ["version"],
-    " terminó antes de que el servidor aceptara el reinicio."
-  ],
-  "a21dc78925a16ea3": "La app de escritorio se reanudó sin instalar la actualización preparada.",
-  "a39fc2719a7760d6": ["La actualización a t3@", ["version"], " se aplicó."],
-  "94a4108f41bb9fa7": ["La actualización a t3@", ["version"], " se revirtió."],
-  "b0e78051d0f50f7d": ["La actualización a t3@", ["version"], " falló."],
-  "271334d88b8554f9": "Falló la actualización del servidor.",
-  "65a0c52354e19a48": [
-    "Esta compilación ",
-    [
-      "build",
-      "select",
-      {
-        "nightly": "Nightly",
-        "other": "Estable"
-      }
-    ],
-    " no puede actualizarse por sí sola desde el canal ",
-    [
-      "saved",
-      "select",
-      {
-        "nightly": "Nightly",
-        "other": "Estable"
-      }
-    ],
-    ". Vuelve a poner el canal de actualizaciones en ",
-    [
-      "build",
-      "select",
-      {
-        "nightly": "Nightly",
-        "other": "Estable"
-      }
-    ],
-    " o usa Revisar junto a Canal de actualizaciones para reintentar el cambio a ",
-    [
-      "saved",
-      "select",
-      {
-        "nightly": "Nightly",
-        "other": "Estable"
-      }
-    ],
-    "."
-  ],
-  "bea831d808c58a30": "Falló la actualización del servidor:",
   "7d58eea9b7b3617b": "No se pudieron sincronizar los datos del entorno.",
   "1f18ce565b54190e": [
     [
@@ -5771,7 +5703,6 @@
   "53bd5713144c647c": "Rama base",
   "1a1bbef01a4c2aaf": "Destino",
   "b6d8055f0ebe5dbc": "Almacenamiento del cliente",
-  "eca8f0f5e82dca02": "Diagnóstico",
   "fc4d22d805be5987": "Cuenta",
   "52057c74d550af7f": "Licencias de código abierto",
   "91f39260b17d267c": "Aviso de licencia",
@@ -5781,7 +5712,6 @@
   "a98430e73239726f": "Añadir proyecto",
   "e80ac53c256085a3": "Archivos",
   "bbf9a49fb1803539": "Ejecución",
-  "4caaafb5bd6e5556": "Legal",
   "7ab6ee084822c3f4": ["Configurar ", ["product"]],
   "2fbd421139ce3c29": "Atrás",
   "534ca1f3a56c84db": "Abrir ajustes",
@@ -6888,7 +6818,6 @@
   "d3525873a1d4f72a": "Nueva pestaña",
   "a7ddc2e3231f2462": "Actualizar entornos",
   "b7a9f45c51f95881": ["Inicia sesión en tu cuenta de T3 para configurar ", ["product"], "."],
-  "bb42e5259b4a0da4": "Ayuda al equipo de T3 Code a solucionar problemas de conexión. Las trazas incluyen tiempos, tipos de error, un ID de esta sesión de la app y la versión de la app, nunca tus hilos, prompts ni código. Puedes cambiarlo en Ajustes > Acerca de T3 Code > Diagnóstico.",
   "ec88a8212d95fe67": "No volver a mostrar",
   "e6c774f715d65012": "Fecha de vinculación no disponible",
   "94faa9bf76c95da8": ["Vinculado el ", ["date"]],
@@ -7230,25 +7159,6 @@
       "t": "s"
     }
   },
-  "16f7045d6e848fd9": "Fallos al iniciar",
-  "464403aea87c6189": "Registro de fallos no disponible",
-  "7464b878a45eda77": "Los registros de fallos al iniciar solo se guardan en las compilaciones de la tienda y de TestFlight.",
-  "02a6498aa557646c": "No hay fallos al iniciar",
-  "551565c1486bab13": "Nada ha tumbado la app durante el inicio en los últimos 7 días.",
-  "21909c9df33e218b": "Acciones",
-  "f0f10661820bdfea": "Copiado",
-  "b2f86b4d505ef0ab": "Copiar informe de fallo",
-  "b769ecfb64585798": "Informes de fallos",
-  "dc7bb245682702c3": "Enviar informes de fallos",
-  "ca49803f0ea85df9": "Diagnóstico de conexión",
-  "e98d7b1583b5057c": [
-    "Cuando la app se conecta a un ordenador mediante ",
-    ["product"],
-    ", envía al equipo de T3 Code cuánto tardó cada paso, el tipo de error, un ID de esta sesión de la app y la versión de la app. Las trazas nunca incluyen tus hilos, prompts ni código."
-  ],
-  "93eb8ae0bf209025": "Leyendo el registro de fallos…",
-  "4429ccae147b2b2f": "Pega el informe en una incidencia de GitHub. Contiene la versión de la app, el mensaje de error de JavaScript y la pila de componentes. Los mensajes de error pueden citar valores de la app, así que revísalo antes de compartirlo.",
-  "58df920ec2681250": "Cuando la app falla o encuentra un error, envía al equipo de T3 Code el mensaje de error, la traza de la pila, la versión de la app y el modelo y la versión del sistema del dispositivo. Cada inicio también envía tiempos de arranque. Los informes llevan un ID aleatorio para esta instalación.",
   "1dd993097b000338": "No se pudo mostrar el diff",
   "9f5803fbf9c4c9f2": "Prueba a cargar de nuevo la vista del diff.",
   "6303d25312581389": "Reintentar diff",
@@ -7741,6 +7651,7 @@
   "e5303c69b96c06dc": "Revisar cambios",
   "d06b4f34bb41ab30": "Copiar enlace de la PR o hilo",
   "ee6c5844f9bfa854": "Compartir con un invitado",
+  "37217296b2d03faf": "Mover a un proyecto…",
   "338147cdb95ab166": "Continuar en otra máquina",
   "4e5476e3ca5fb3ab": ["Nuevo hilo · ", ["environment"]],
   "f101ed3586e8039c": "Cerrar paleta de comandos",
@@ -7770,7 +7681,6 @@
   "94085cbbb38a0351": "Ensanchar panel",
   "d80ba0b64baf79e6": "Estrechar panel",
   "8451b629b604f32b": [["width"], " puntos de ancho"],
-  "ae81653f020635c8": "Enviar trazas de conexión",
   "d3f64b38320167b5": "El proyecto ya existe",
   "cbb42841a3261502": [["title"], " sigue archivado. Inténtalo más tarde."],
   "f5e7433b460e2114": "No se añadió el proyecto",
@@ -7783,6 +7693,7 @@
   "b7dc7d87177ab427": "El proyecto se creó, pero aún no ha llegado a este dispositivo. Aparecerá en la lista de proyectos cuando la conexión se ponga al día.",
   "f547f83be0bbe900": "Creado sin un primer commit",
   "9311d191093f2b50": ["No se pudo crear el repositorio de ", ["provider"]],
+  "3b89afbe41e33667": "Ruta de la carpeta",
   "ea5758af01cd62b9": "Inicia o vuelve a conectar un entorno antes de añadir un proyecto.",
   "e0d8f72e5eb2c0a9": ["Repositorio de ", ["provider"]],
   "50202720d8a9c7b6": "Clonar desde una URL remota",
@@ -7806,6 +7717,9 @@
   "47d6ff1f1ce9259b": "Crear proyecto",
   "773b27e0db18f18e": "Añadir proyecto existente",
   "ba013365eeb16a3c": "Abre una carpeta o clona un repositorio",
+  "a2b6a9bf7a33afb7": "Cambiar la carpeta del proyecto",
+  "e7bd97e7e42f893c": "Elegir una carpeta de trabajo",
+  "39db243430e8a76e": "Usar esta carpeta",
   "a0f6a0dbc5d114e1": "Todavía hay un mensaje pendiente de envío en este dispositivo. Envíalo o descártalo primero.",
   "36ece9a6a959f73c": "No se pudo iniciar la clonación.",
   "314c0ce228e82d6e": "Destino del clon",
@@ -9392,32 +9306,6 @@
   "3d4be11b053efa4a": ["Ruta ", ["position"], " de ", ["count"]],
   "ebecc712208e02ad": [["address"], " · encontrada automáticamente"],
   "369d06ab8037283f": "Se aplica a la ruta marcada como En uso. Otras rutas pueden tener permisos distintos y no se han comprobado.",
-  "27466aeeff56956a": ["¿Actualizar ", ["environment"], "?"],
-  "c3e3275eb18a9258": [
-    "Instala ",
-    ["product"],
-    " ",
-    ["version"],
-    ". ",
-    ["product"],
-    " se reinicia en esa máquina y se vuelve a conectar. Los hilos en ejecución pueden interrumpirse."
-  ],
-  "97dc8d17b7903d75": "Actualizar",
-  "df0efc81cb7bcfa1": ["Versión ", ["version"]],
-  "4a5322248e3eb6a1": "Actualización necesaria",
-  "33568e1ec527ca9b": "Reiniciando y reconectando…",
-  "b87311431b699e09": "Instalando la actualización…",
-  "2afa39d723d2310b": "Descargando la actualización…",
-  "9b6270295aed9be3": ["La versión ", ["version"], " está disponible."],
-  "29ae57a173db626e": "Aún no hay ninguna versión más reciente.",
-  "e6f3e7ba99fb4039": [
-    "Esta app necesita una versión más reciente de ",
-    ["product"],
-    " en esta máquina."
-  ],
-  "785d723afe13e35d": "Buscar actualizaciones",
-  "a6fb12d3c1a0859c": "Reintentar actualización",
-  "72dea87608e4858d": ["Actualizar a ", ["version"]],
   "b752d257b98e76e8": "Repositorio Git",
   "bf3283f05a785a2d": "Carpeta",
   "e9e59cea46148bff": "No encontrada",
@@ -9442,11 +9330,6 @@
   "fb3e47fd490abb12": "Borrar búsqueda de hilos",
   "73c444d8a301d049": "Primero abre un formulario de tarea programada.",
   "82d19e72f239570e": "No hay hilos coincidentes",
-  "048f1619c9b7a71d": "Falló la actualización",
-  "98221e86b713e652": "Comprobando…",
-  "bff2cac3aec08574": "Descargando…",
-  "e53efea34895f488": "Actualización lista",
-  "e0f68c2e11d6a0a1": "Reiniciando…",
   "2db0c95613f59c24": "App",
   "18040c4f55f3b533": "Versión",
   "89607fc089432360": ["¿Borrar la caché de ", ["environment"], "?"],
@@ -9456,6 +9339,7 @@
   "e1a3b3c72fc2b1b5": "Esto quita los datos sin conexión de todos los entornos. Las conexiones, credenciales, datos de la cuenta y preferencias de la app se mantienen.",
   "8edd95f4b3296668": "Borrar todas las cachés",
   "e71312b4146fa272": "Cachés de entornos",
+  "21909c9df33e218b": "Acciones",
   "07c08d8848b6b769": ["Borrar ", ["size"]],
   "3a006fac1ccf309d": "Borrar cachés",
   "990fbcf67ee6866e": ["Borrar ", ["size"], " de datos en caché"],
@@ -9467,27 +9351,8 @@
   "0f8f21eb6c71c604": "Borrar las cachés nunca quita las conexiones de entornos, las credenciales, los datos de la cuenta ni las preferencias de apariencia.",
   "66c6b478f21bc67a": "El almacenamiento del cliente no está disponible temporalmente. Inténtalo de nuevo tras reiniciar la app.",
   "3bc87e304318762a": "No se pudo completar la acción. Inténtalo de nuevo.",
-  "d1ea933de69c01dd": "¿Actualizar el entorno?",
-  "c83f1bb3e7755ff6": [
-    "Instala ",
-    ["product"],
-    " ",
-    ["version"],
-    ". La app de escritorio se cerrará y se volverá a abrir. Los hilos en ejecución pueden interrumpirse."
-  ],
-  "11f1a4ff0c4d7992": [
-    "Instala ",
-    ["product"],
-    " ",
-    ["version"],
-    ". El servidor se reiniciará y se volverá a conectar. Los hilos en ejecución pueden interrumpirse."
-  ],
-  "56a8ce1ec65b9995": ["Actualizado a ", ["version"], "."],
   "4b600395ccdec9fc": "Conexión",
   "3506f333d9e42368": "Esta conexión no tiene permiso para gestionar el entorno.",
-  "a15257510a1a91f5": "Está todo actualizado.",
-  "cc6d88f9820517a8": "Actualiza la app de escritorio en esta máquina.",
-  "41b67c1c5549c994": ["Actualiza y reinicia ", ["product"], " en esta máquina."],
   "513d89bb3dc1272b": ["Obtener ayuda de ", ["organization"]],
   "034a77be6f19e5b8": "Actualizar proveedores",
   "3ca016f9b59fd6a9": "Estado de los proveedores actualizado.",
@@ -9496,6 +9361,7 @@
   "a98dd2820514f1f8": "Actualización en cola",
   "5c9c90869136d851": "Actualización en curso",
   "d0f8d64ce6c3a96d": "Actualización completada",
+  "048f1619c9b7a71d": "Falló la actualización",
   "7c822139370cacc2": "Actualización sin cambios",
   "028bf979f151d2a6": ["Actualizar ", ["provider"]],
   "765b349b61bb515d": "Este entorno ya no está guardado en este dispositivo.",
@@ -9547,7 +9413,6 @@
   "10de548c96c85de5": "Tecla Retorno",
   "06cd6b2977eca575": "Se aplica al cuadro de mensaje cuando hay un teclado físico conectado.",
   "2d305326dda2e5da": "Del sistema",
-  "49cdf81a7cacba8c": "Legal",
   "594e7e2af13a8e52": "Los teléfonos muestran las cuatro primeras secciones activadas; las barras de las tabletas Android muestran todas las activadas. Las secciones restantes aparecen arriba en Ajustes. Las secciones ocultas solo aparecen aquí. Ajustes siempre queda al final. Se guarda en este dispositivo.",
   "da0dc475b7661db3": "La personalización de pestañas está disponible cuando hay seis secciones, incluida Ajustes.",
   "55e1dbf06069a49a": "Orden de las pestañas",
@@ -10115,6 +9980,7 @@
   "ad4b2266be8e33a7": ["Progreso de la descarga de ", ["model"]],
   "a135458db20815f8": "Modelo local",
   "89761ede903fb92e": "No disponible en este entorno",
+  "98221e86b713e652": "Comprobando…",
   "7e5e2d5fb7782e28": ["Verificando ", ["model"], "…"],
   "b08c65636c1e0169": ["Descargando ", ["model"], " · ", ["percent"], "%"],
   "d43bc620c41b02e2": ["Modelo local · ", ["size"]],
@@ -10153,14 +10019,6 @@
     ["provider"],
     " con la que esta cuenta tiene la sesión iniciada."
   ],
-  "ac6e291d0364e865": [
-    "No se pudieron comprobar las versiones (",
-    ["status"],
-    "). Inténtalo de nuevo."
-  ],
-  "fc230b458d2e6847": ["No se encontró ninguna versión ", ["channel"], "."],
-  "fd5639b545281ae6": "No se pudo buscar actualizaciones.",
-  "caa740edef55246a": "Se agotó el tiempo de búsqueda de actualizaciones. Inténtalo de nuevo.",
   "8ff45796457632f4": ["Hilo ", ["id"]],
   "652b56316179c8ac": "Cada semana",
   "dfa48ee9d2d04b19": [
@@ -10388,7 +10246,6 @@
   "231fe0fdc5cf87a1": "reiniciar",
   "75ae5b22718a4133": "gestionar entornos",
   "45f8a509e1694a73": "versión",
-  "1cccc8d7714fb9e6": "diagnóstico",
   "6242a11a71a13faf": "almacenamiento del cliente",
   "4f9fe492d32c6974": "caché",
   "73672a131f583005": "legal",
@@ -10520,6 +10377,7 @@
   "b2ec7dff2dde1179": "Editando mensaje en cola",
   "3cf5edff32d8b019": "Descartar límites de uso",
   "3b83ac2c1d6ca9ae": "Límites de uso",
+  "f0f10661820bdfea": "Copiado",
   "08f84137ff220fcd": "Fecha y hora",
   "3b5b767e7f5cb670": "Duración",
   "ab1925265e8f195c": "Minutos",
@@ -11088,6 +10946,7 @@
   "2d70e3b344c65591": "No se pudo mostrar la conversación",
   "84f4cf2931251360": "Envía comentarios para rechazar esta solicitud",
   "071b8c1c6ac06f60": "Envía un mensaje para rechazar y redirigir al agente",
+  "4cf9f622f256004d": "Falta la carpeta de trabajo",
   "3931dd33281646aa": "Iniciando la tarea…",
   "1e4799a24780496c": "Copiar enlace del prompt",
   "c8b554791f39f200": [["title"], " ", ["before"], " → ", ["after"], " tokens"],
@@ -11448,6 +11307,16 @@
   ],
   "ad759f5617a56aad": "Su hilo aún no está disponible",
   "2a61b633ec5035a5": "Aún no hay agentes",
+  "16b4c53c12aac779": "Elegir carpeta",
+  "73ec94623d406aa9": "Continuar sin proyecto",
+  "82bae19370780d87": "Volver a comprobar",
+  "498701a5b08b60f0": "Mover el hilo a un proyecto",
+  "fcd156036dc2d6e9": "No se pudo cambiar el espacio de trabajo.",
+  "6984eaf8ef935d1e": "Mover hilo",
+  "0ee67c40e79362f8": "Falta la carpeta de trabajo",
+  "2df76011417604dd": "Este hilo continuará en una carpeta vacía. La conversación se queda aquí.",
+  "9ed416604a3e6a5f": "La conversación sigue en el hilo. Los archivos se quedan en su carpeta actual.",
+  "6837963e9a802a65": "Carpeta actual",
   "d78f456d2f703d4b": ["Se reanuda ", ["date"], "."],
   "d9bd02973d2041d5": ["Se restableció ", ["date"], "."],
   "08dda9f2f412fd4b": ["Se restablece ", ["date"], "."],
@@ -11855,12 +11724,6 @@
   "94a98eaedcb11fe4": "El servidor no pudo prepararlo.",
   "bd3eb121e41826a9": "No se pudieron cargar los borradores.",
   "2fb50136186574af": "Triaje",
-  "ca910cc23088a216": "No se pudo descargar la actualización.",
-  "2c04f3c4fc32a199": "No se pudo guardar el estado pendiente.",
-  "e73066565ec617af": "Descargada, pero no se pudo reiniciar la app.",
-  "33ceaf55cd028504": "Se ha descargado una versión nueva que se instala automáticamente la próxima vez que salgas de la app. ¿Instalarla ahora?",
-  "e821adbeb7085e2f": "Más tarde",
-  "f6b7dae49b652100": "Instalar ahora",
   "6753deea17e91bf5": "Uso compartido de ChatGPT",
   "6548d89073d94bb4": [
     {
@@ -12496,13 +12359,6 @@
   ],
   "02696cd6db3aca1f": "Todos los entornos conectados",
   "a5e29a3587e3625c": [["project"], " · Archivado"],
-  "5b447cf6a1f6c98e": "Cerrar documento legal",
-  "911df238f32f635f": "Abrir los documentos legales en el navegador externo",
-  "e41992e7a0c790d7": ["No se pudo cargar ", ["document"]],
-  "0b069aa27d11360d": "Intentar de nuevo",
-  "f1717c61ed32a017": "No se pudo cargar la página.",
-  "e2b627ac127b8f23": ["El servidor devolvió el estado ", ["status"], "."],
-  "7ea577074766295f": "Abrir en el navegador",
   "7f82a2bdd249e4f9": "Usar valores predeterminados",
   "84dd53f770598d36": "Usar los valores predeterminados del entorno para este proyecto",
   "0c6a492b49c4667c": ["Gestionar ", ["provider"]],
@@ -12802,21 +12658,5 @@
   "729aee320c60dae6": "Ocultar todo",
   "85e05be6a9ae3c23": "Zen",
   "9ef3a733ac26bb62": "Llamadas a herramientas en el chat",
-  "8d545d54c0a9e950": "Oculta los comandos, ediciones y búsquedas que ejecutan los agentes. Ocultar las correctas mantiene los fallos. Zen solo muestra las respuestas finales. Las aprobaciones, preguntas y errores siempre se muestran.",
-  "37217296b2d03faf": "Mover a un proyecto…",
-  "3b89afbe41e33667": "Ruta de la carpeta",
-  "a2b6a9bf7a33afb7": "Cambiar la carpeta del proyecto",
-  "e7bd97e7e42f893c": "Elegir una carpeta de trabajo",
-  "39db243430e8a76e": "Usar esta carpeta",
-  "4cf9f622f256004d": "Falta la carpeta de trabajo",
-  "16b4c53c12aac779": "Elegir carpeta",
-  "73ec94623d406aa9": "Continuar sin proyecto",
-  "82bae19370780d87": "Volver a comprobar",
-  "498701a5b08b60f0": "Mover el hilo a un proyecto",
-  "fcd156036dc2d6e9": "No se pudo cambiar el espacio de trabajo.",
-  "6984eaf8ef935d1e": "Mover hilo",
-  "0ee67c40e79362f8": "Falta la carpeta de trabajo",
-  "2df76011417604dd": "Este hilo continuará en una carpeta vacía. La conversación se queda aquí.",
-  "9ed416604a3e6a5f": "La conversación sigue en el hilo. Los archivos se quedan en su carpeta actual.",
-  "6837963e9a802a65": "Carpeta actual"
+  "8d545d54c0a9e950": "Oculta los comandos, ediciones y búsquedas que ejecutan los agentes. Ocultar las correctas mantiene los fallos. Zen solo muestra las respuestas finales. Las aprobaciones, preguntas y errores siempre se muestran."
 }

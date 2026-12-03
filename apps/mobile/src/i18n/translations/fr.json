@@ -16,11 +16,6 @@
   "ece7c59acc26a52f": "Résolution des deltas",
   "72ff7998c0bc5796": "Extraction des fichiers",
   "f999afca00c8768e": "Bloqué",
-  "1c0b60942485e277": [["organization"], " gère les mises à jour de T3 Code."],
-  "3790963245580be2": [
-    ["organization"],
-    " gère les mises à jour de T3 Code. Seules les versions stables peuvent être installées."
-  ],
   "78f24f0bffc911e5": [["organization"], " limite les fils au mode Supervisé."],
   "3d01047596ba4f86": [
     ["organization"],
@@ -2629,7 +2624,6 @@
   "061db4286660c980": "Cet appareil est hors ligne",
   "7ada273df5553bca": "Cet appareil charge encore sa connexion T3 Connect",
   "bc1e9f13486ec3a5": [["host"], " attend que quelqu’un approuve cet appareil"],
-  "48914c27b7c236c1": [["host"], " utilise une ancienne version de T3 Code"],
   "1264a8595d7f54c0": "L’horloge de cet appareil est décalée",
   "7f1fbbeca06af652": [["host"], " n’est pas associé à votre compte T3 Connect"],
   "a74cb03733de05dd": "T3 Connect a renvoyé une erreur",
@@ -2676,7 +2670,6 @@
     ["host"],
     "."
   ],
-  "2cdb53a074eaf3e2": ["Mettez à jour T3 Code sur ", ["host"], "."],
   "1bac9f2b328d0f1a": [
     "Activez la date et l’heure automatiques sur cet appareil et sur ",
     ["host"],
@@ -2778,12 +2771,6 @@
   "78b74c9039fcde9a": "Seuls les environnements bearer enregistrés peuvent être modifiés.",
   "3aebd53b885b54da": "Les identifiants bearer enregistrés ne sont pas disponibles.",
   "91944040850cf263": "Le libellé de l’environnement ne peut pas être vide.",
-  "b621c5f18bf15dbe": [
-    "Mettez à jour T3 Code sur ",
-    ["host"],
-    " manuellement ; il ne peut pas se mettre à jour seul."
-  ],
-  "eb5348123c451d7e": [["host"], " n’est pas revenu sur une version compatible de T3 Code."],
   "967e098b5f1cd486": "Disponible",
   "7ca97056e5a14fad": "Hors ligne",
   "e5178e2feb17b236": "Connexion...",
@@ -3345,61 +3332,6 @@
   "bc5b3e98befaf0e5": ["L’environnement ", ["environmentId"], " est hors ligne."],
   "a73d2c3ed489108b": ["L’environnement ", ["environmentId"], " est bloqué."],
   "c1600e511e771dce": ["L’environnement ", ["environmentId"], " n’est pas connecté."],
-  "90164b8a5bf68c9f": [
-    "Impossible de confirmer que le serveur a redémarré sur t3@",
-    ["version"],
-    ". Reconnectez-vous pour vérifier le résultat de la mise à jour."
-  ],
-  "0c081aa150cccda2": [
-    "La mise à jour t3@",
-    ["version"],
-    " s’est arrêtée avant que le serveur n’accepte le redémarrage."
-  ],
-  "a21dc78925a16ea3": "L’app de bureau a repris sans installer la mise à jour préparée.",
-  "a39fc2719a7760d6": ["La mise à jour t3@", ["version"], " a été validée."],
-  "94a4108f41bb9fa7": ["La mise à jour t3@", ["version"], " a été annulée."],
-  "b0e78051d0f50f7d": ["La mise à jour t3@", ["version"], " a échoué."],
-  "271334d88b8554f9": "Échec de la mise à jour du serveur.",
-  "65a0c52354e19a48": [
-    "Cette version ",
-    [
-      "build",
-      "select",
-      {
-        "nightly": "Nightly",
-        "other": "Stable"
-      }
-    ],
-    " ne peut pas se mettre à jour seule depuis le canal ",
-    [
-      "saved",
-      "select",
-      {
-        "nightly": "Nightly",
-        "other": "Stable"
-      }
-    ],
-    ". Remettez le canal de mise à jour sur ",
-    [
-      "build",
-      "select",
-      {
-        "nightly": "Nightly",
-        "other": "Stable"
-      }
-    ],
-    ", ou utilisez Consulter à côté de Canal de mise à jour pour relancer le passage à ",
-    [
-      "saved",
-      "select",
-      {
-        "nightly": "Nightly",
-        "other": "Stable"
-      }
-    ],
-    "."
-  ],
-  "bea831d808c58a30": "Échec de la mise à jour du serveur :",
   "7d58eea9b7b3617b": "Impossible de synchroniser les données de l’environnement.",
   "1f18ce565b54190e": [
     [
@@ -5798,7 +5730,6 @@
   "53bd5713144c647c": "Branche de base",
   "1a1bbef01a4c2aaf": "Destination",
   "b6d8055f0ebe5dbc": "Stockage du client",
-  "eca8f0f5e82dca02": "Diagnostics",
   "fc4d22d805be5987": "Compte",
   "52057c74d550af7f": "Licences open source",
   "91f39260b17d267c": "Mention de licence",
@@ -5808,7 +5739,6 @@
   "a98430e73239726f": "Ajouter un projet",
   "e80ac53c256085a3": "Fichiers",
   "bbf9a49fb1803539": "Exécution",
-  "4caaafb5bd6e5556": "Mentions légales",
   "7ab6ee084822c3f4": ["Configurer ", ["product"]],
   "2fbd421139ce3c29": "Revenir en arrière",
   "534ca1f3a56c84db": "Ouvrir les paramètres",
@@ -6924,7 +6854,6 @@
   "d3525873a1d4f72a": "Nouvel onglet",
   "a7ddc2e3231f2462": "Actualiser les environnements",
   "b7a9f45c51f95881": ["Connectez-vous à votre compte T3 pour configurer ", ["product"], "."],
-  "bb42e5259b4a0da4": "Aide l’équipe T3 Code à résoudre les problèmes de connexion. Les traces contiennent des durées, des types d’erreur, un identifiant de cette session de l’app et la version de l’app, jamais vos fils, prompts ni votre code. Modifiable dans Réglages > À propos de T3 Code > Diagnostic.",
   "ec88a8212d95fe67": "Ne plus afficher",
   "e6c774f715d65012": "Date d’association indisponible",
   "94faa9bf76c95da8": ["Associé le ", ["date"]],
@@ -7271,25 +7200,6 @@
       "t": "s"
     }
   },
-  "16f7045d6e848fd9": "Plantages au démarrage",
-  "464403aea87c6189": "Journal des plantages indisponible",
-  "7464b878a45eda77": "Les plantages au démarrage ne sont enregistrés que dans les builds de l’App Store et de TestFlight.",
-  "02a6498aa557646c": "Aucun plantage au démarrage",
-  "551565c1486bab13": "Rien n’a fait planter l’app au lancement ces 7 derniers jours.",
-  "21909c9df33e218b": "Actions",
-  "f0f10661820bdfea": "Copié",
-  "b2f86b4d505ef0ab": "Copier le rapport de plantage",
-  "b769ecfb64585798": "Rapports de plantage",
-  "dc7bb245682702c3": "Envoyer les rapports de plantage",
-  "ca49803f0ea85df9": "Diagnostic de connexion",
-  "e98d7b1583b5057c": [
-    "Quand l’app se connecte à un ordinateur via ",
-    ["product"],
-    ", elle envoie à l’équipe T3 Code la durée de chaque étape, le type d’erreur, un identifiant de cette session de l’app et la version de l’app. Les traces n’incluent jamais vos fils, prompts ni votre code."
-  ],
-  "93eb8ae0bf209025": "Lecture du journal des plantages…",
-  "4429ccae147b2b2f": "Collez le rapport dans une issue GitHub. Il contient la version de l’app, le message d’erreur JavaScript et la pile des composants. Les messages d’erreur peuvent citer des valeurs de l’app, relisez-le donc avant de le partager.",
-  "58df920ec2681250": "Quand l’app plante ou rencontre une erreur, elle envoie à l’équipe T3 Code le message d’erreur, la trace de pile, la version de l’app, ainsi que le modèle et la version du système de l’appareil. Chaque lancement envoie aussi les temps de démarrage. Les rapports portent un ID aléatoire propre à cette installation.",
   "1dd993097b000338": "Impossible d’afficher le diff",
   "9f5803fbf9c4c9f2": "Essayez de recharger la vue du diff.",
   "6303d25312581389": "Recharger le diff",
@@ -7782,6 +7692,7 @@
   "e5303c69b96c06dc": "Vérifier les modifications",
   "d06b4f34bb41ab30": "Copier le lien de la PR ou le fil",
   "ee6c5844f9bfa854": "Partager avec un invité",
+  "37217296b2d03faf": "Déplacer vers un projet…",
   "338147cdb95ab166": "Continuer sur une autre machine",
   "4e5476e3ca5fb3ab": ["Nouveau fil · ", ["environment"]],
   "f101ed3586e8039c": "Fermer la palette de commandes",
@@ -7811,7 +7722,6 @@
   "94085cbbb38a0351": "Élargir le volet",
   "d80ba0b64baf79e6": "Rétrécir le volet",
   "8451b629b604f32b": [["width"], " points de large"],
-  "ae81653f020635c8": "Envoyer les traces de connexion",
   "d3f64b38320167b5": "Le projet existe déjà",
   "cbb42841a3261502": [["title"], " est toujours archivé. Réessayez plus tard."],
   "f5e7433b460e2114": "Projet non ajouté",
@@ -7824,6 +7734,7 @@
   "b7dc7d87177ab427": "Le projet a été créé mais n’est pas encore arrivé sur cet appareil. Il apparaîtra dans la liste des projets dès que la connexion aura rattrapé son retard.",
   "f547f83be0bbe900": "Créé sans premier commit",
   "9311d191093f2b50": ["Impossible de créer le dépôt ", ["provider"]],
+  "3b89afbe41e33667": "Chemin du dossier",
   "ea5758af01cd62b9": "Démarrez ou reconnectez un environnement avant d’ajouter un projet.",
   "e0d8f72e5eb2c0a9": ["Dépôt ", ["provider"]],
   "50202720d8a9c7b6": "Cloner depuis une URL distante",
@@ -7847,6 +7758,9 @@
   "47d6ff1f1ce9259b": "Créer le projet",
   "773b27e0db18f18e": "Ajouter un projet existant",
   "ba013365eeb16a3c": "Ouvrir un dossier ou cloner un dépôt",
+  "a2b6a9bf7a33afb7": "Changer le dossier du projet",
+  "e7bd97e7e42f893c": "Choisir un dossier de travail",
+  "39db243430e8a76e": "Utiliser ce dossier",
   "a0f6a0dbc5d114e1": "Un message attend encore d’être envoyé depuis cet appareil. Envoyez-le ou supprimez-le d’abord.",
   "36ece9a6a959f73c": "Impossible de lancer le clonage.",
   "314c0ce228e82d6e": "Destination du clone",
@@ -9433,32 +9347,6 @@
   "3d4be11b053efa4a": ["Route ", ["position"], " sur ", ["count"]],
   "ebecc712208e02ad": [["address"], " · trouvée automatiquement"],
   "369d06ab8037283f": "S’applique à la route marquée Utilisée. Les autres routes peuvent avoir des autorisations différentes et n’ont pas été vérifiées.",
-  "27466aeeff56956a": ["Mettre à jour ", ["environment"], " ?"],
-  "c3e3275eb18a9258": [
-    "Installer ",
-    ["product"],
-    " ",
-    ["version"],
-    ". ",
-    ["product"],
-    " redémarre sur cette machine et se reconnecte. Les fils en cours peuvent être interrompus."
-  ],
-  "97dc8d17b7903d75": "Mettre à jour",
-  "df0efc81cb7bcfa1": ["Version ", ["version"]],
-  "4a5322248e3eb6a1": "Mise à jour requise",
-  "33568e1ec527ca9b": "Redémarrage et reconnexion…",
-  "b87311431b699e09": "Installation de la mise à jour…",
-  "2afa39d723d2310b": "Téléchargement de la mise à jour…",
-  "9b6270295aed9be3": ["La version ", ["version"], " est disponible."],
-  "29ae57a173db626e": "Aucune version plus récente n’est encore disponible.",
-  "e6f3e7ba99fb4039": [
-    "Cette app nécessite une version plus récente de ",
-    ["product"],
-    " sur cette machine."
-  ],
-  "785d723afe13e35d": "Rechercher des mises à jour",
-  "a6fb12d3c1a0859c": "Réessayer la mise à jour",
-  "72dea87608e4858d": ["Mettre à jour vers ", ["version"]],
   "b752d257b98e76e8": "Dépôt Git",
   "bf3283f05a785a2d": "Dossier",
   "e9e59cea46148bff": "Introuvable",
@@ -9483,11 +9371,6 @@
   "fb3e47fd490abb12": "Effacer la recherche de fils",
   "73c444d8a301d049": "Ouvrez d’abord un formulaire de tâche planifiée.",
   "82d19e72f239570e": "Aucun fil correspondant",
-  "048f1619c9b7a71d": "Échec de la mise à jour",
-  "98221e86b713e652": "Vérification…",
-  "bff2cac3aec08574": "Téléchargement…",
-  "e53efea34895f488": "Mise à jour prête",
-  "e0f68c2e11d6a0a1": "Redémarrage…",
   "2db0c95613f59c24": "App",
   "18040c4f55f3b533": "Version",
   "89607fc089432360": ["Vider le cache de ", ["environment"], " ?"],
@@ -9497,6 +9380,7 @@
   "e1a3b3c72fc2b1b5": "Cela supprime les données hors ligne de chaque environnement. Les connexions, identifiants, données du compte et préférences de l’app restent intacts.",
   "8edd95f4b3296668": "Vider tous les caches",
   "e71312b4146fa272": "Caches des environnements",
+  "21909c9df33e218b": "Actions",
   "07c08d8848b6b769": ["Libérer ", ["size"]],
   "3a006fac1ccf309d": "Vider les caches",
   "990fbcf67ee6866e": ["Libérer ", ["size"], " de données en cache"],
@@ -9508,27 +9392,8 @@
   "0f8f21eb6c71c604": "Vider les caches ne supprime jamais les connexions aux environnements, les identifiants, les données du compte ni les préférences d’apparence.",
   "66c6b478f21bc67a": "Le stockage du client est temporairement indisponible. Réessayez après avoir redémarré l’app.",
   "3bc87e304318762a": "L’action n’a pas pu être effectuée. Réessayez.",
-  "d1ea933de69c01dd": "Mettre à jour l’environnement ?",
-  "c83f1bb3e7755ff6": [
-    "Installer ",
-    ["product"],
-    " ",
-    ["version"],
-    ". L’app de bureau va se fermer et se relancer. Les fils en cours peuvent être interrompus."
-  ],
-  "11f1a4ff0c4d7992": [
-    "Installer ",
-    ["product"],
-    " ",
-    ["version"],
-    ". Le serveur va redémarrer et se reconnecter. Les fils en cours peuvent être interrompus."
-  ],
-  "56a8ce1ec65b9995": ["Mis à jour vers ", ["version"], "."],
   "4b600395ccdec9fc": "Connexion",
   "3506f333d9e42368": "Cette connexion n’est pas autorisée à gérer l’environnement.",
-  "a15257510a1a91f5": "Vous êtes à jour.",
-  "cc6d88f9820517a8": "Mettez à jour l’app de bureau sur cette machine.",
-  "41b67c1c5549c994": ["Mettez à jour et redémarrez ", ["product"], " sur cette machine."],
   "513d89bb3dc1272b": ["Obtenir de l’aide de ", ["organization"]],
   "034a77be6f19e5b8": "Actualiser les fournisseurs",
   "3ca016f9b59fd6a9": "Statut des fournisseurs actualisé.",
@@ -9537,6 +9402,7 @@
   "a98dd2820514f1f8": "Mise à jour en file d’attente",
   "5c9c90869136d851": "Mise à jour en cours",
   "d0f8d64ce6c3a96d": "Mise à jour réussie",
+  "048f1619c9b7a71d": "Échec de la mise à jour",
   "7c822139370cacc2": "Mise à jour sans changement",
   "028bf979f151d2a6": ["Mettre à jour ", ["provider"]],
   "765b349b61bb515d": "Cet environnement n’est plus enregistré sur cet appareil.",
@@ -9588,7 +9454,6 @@
   "10de548c96c85de5": "Touche Retour",
   "06cd6b2977eca575": "S’applique à la zone de saisie quand un clavier physique est connecté.",
   "2d305326dda2e5da": "Par défaut du système",
-  "49cdf81a7cacba8c": "Mentions légales",
   "594e7e2af13a8e52": "Les téléphones affichent les quatre premières sections activées ; les barres latérales des tablettes Android affichent toutes les sections activées. Les sections restantes apparaissent en haut des Paramètres. Les sections masquées n’apparaissent qu’ici. Paramètres reste toujours en dernier. Enregistré sur cet appareil.",
   "da0dc475b7661db3": "La personnalisation des onglets devient disponible à partir de six sections, Paramètres compris.",
   "55e1dbf06069a49a": "Ordre des onglets",
@@ -10160,6 +10025,7 @@
   "ad4b2266be8e33a7": ["Progression du téléchargement de ", ["model"]],
   "a135458db20815f8": "Modèle local",
   "89761ede903fb92e": "Non disponible dans cet environnement",
+  "98221e86b713e652": "Vérification…",
   "7e5e2d5fb7782e28": ["Vérification de ", ["model"], "…"],
   "b08c65636c1e0169": ["Téléchargement de ", ["model"], " · ", ["percent"], " %"],
   "d43bc620c41b02e2": ["Modèle local · ", ["size"]],
@@ -10198,10 +10064,6 @@
     ["provider"],
     " avec lequel ce compte est connecté."
   ],
-  "ac6e291d0364e865": ["Impossible de vérifier les versions (", ["status"], "). Réessayez."],
-  "fc230b458d2e6847": ["Aucune version ", ["channel"], " trouvée."],
-  "fd5639b545281ae6": "Impossible de rechercher des mises à jour.",
-  "caa740edef55246a": "La recherche de mises à jour a expiré. Réessayez.",
   "8ff45796457632f4": ["Fil ", ["id"]],
   "652b56316179c8ac": "Toutes les semaines",
   "dfa48ee9d2d04b19": [
@@ -10429,7 +10291,6 @@
   "231fe0fdc5cf87a1": "redémarrer",
   "75ae5b22718a4133": "gérer les environnements",
   "45f8a509e1694a73": "version",
-  "1cccc8d7714fb9e6": "diagnostics",
   "6242a11a71a13faf": "stockage du client",
   "4f9fe492d32c6974": "cache",
   "73672a131f583005": "mentions légales",
@@ -10565,6 +10426,7 @@
   "b2ec7dff2dde1179": "Modification d’un message en file d’attente",
   "3cf5edff32d8b019": "Masquer les limites d’utilisation",
   "3b83ac2c1d6ca9ae": "Limites d’utilisation",
+  "f0f10661820bdfea": "Copié",
   "08f84137ff220fcd": "Date et heure",
   "3b5b767e7f5cb670": "Durée",
   "ab1925265e8f195c": "Minutes",
@@ -11134,6 +10996,7 @@
   "2d70e3b344c65591": "La conversation n’a pas pu être affichée",
   "84f4cf2931251360": "Envoyez un commentaire pour refuser cette demande",
   "071b8c1c6ac06f60": "Envoyez un message pour refuser et réorienter l’agent",
+  "4cf9f622f256004d": "Dossier de travail introuvable",
   "3931dd33281646aa": "Démarrage de la tâche…",
   "1e4799a24780496c": "Copier le lien du prompt",
   "c8b554791f39f200": [["title"], " ", ["before"], " → ", ["after"], " jetons"],
@@ -11494,6 +11357,16 @@
   ],
   "ad759f5617a56aad": "Son fil n’est pas encore disponible",
   "2a61b633ec5035a5": "Pas encore d’agent",
+  "16b4c53c12aac779": "Choisir un dossier",
+  "73ec94623d406aa9": "Continuer sans projet",
+  "82bae19370780d87": "Vérifier à nouveau",
+  "498701a5b08b60f0": "Déplacer la conversation vers un projet",
+  "fcd156036dc2d6e9": "Impossible de changer l’espace de travail.",
+  "6984eaf8ef935d1e": "Déplacer la conversation",
+  "0ee67c40e79362f8": "Dossier de travail introuvable",
+  "2df76011417604dd": "Cette conversation continuera dans un dossier vide. Son historique reste ici.",
+  "9ed416604a3e6a5f": "L’historique de la conversation est conservé. Les fichiers restent dans leur dossier actuel.",
+  "6837963e9a802a65": "Dossier actuel",
   "d78f456d2f703d4b": ["Reprise le ", ["date"], "."],
   "d9bd02973d2041d5": ["Réinitialisé le ", ["date"], "."],
   "08dda9f2f412fd4b": ["Réinitialisation le ", ["date"], "."],
@@ -11905,12 +11778,6 @@
   "94a98eaedcb11fe4": "Le serveur n’a pas pu le préparer.",
   "bd3eb121e41826a9": "Les brouillons n’ont pas pu être chargés.",
   "2fb50136186574af": "Tri",
-  "ca910cc23088a216": "Impossible de télécharger la mise à jour.",
-  "2c04f3c4fc32a199": "Impossible d’enregistrer l’état en attente.",
-  "e73066565ec617af": "Téléchargée, mais impossible de redémarrer l’app.",
-  "33ceaf55cd028504": "Une nouvelle version a été téléchargée et s’installera automatiquement la prochaine fois que vous quitterez l’app. L’installer maintenant ?",
-  "e821adbeb7085e2f": "Plus tard",
-  "f6b7dae49b652100": "Installer maintenant",
   "6753deea17e91bf5": "Utilisation partagée ChatGPT",
   "6548d89073d94bb4": [
     {
@@ -12537,13 +12404,6 @@
   ],
   "02696cd6db3aca1f": "Tous les environnements connectés",
   "a5e29a3587e3625c": [["project"], " · Archivé"],
-  "5b447cf6a1f6c98e": "Fermer le document légal",
-  "911df238f32f635f": "Ouvrir les documents légaux dans un navigateur externe",
-  "e41992e7a0c790d7": ["Impossible de charger le document : ", ["document"]],
-  "0b069aa27d11360d": "Réessayer",
-  "f1717c61ed32a017": "La page n’a pas pu être chargée.",
-  "e2b627ac127b8f23": ["Le serveur a renvoyé le statut ", ["status"], "."],
-  "7ea577074766295f": "Ouvrir dans le navigateur",
   "7f82a2bdd249e4f9": "Utiliser les valeurs par défaut",
   "84dd53f770598d36": "Utiliser les valeurs par défaut de l’environnement pour ce projet",
   "0c6a492b49c4667c": ["Gérer ", ["provider"]],
@@ -12847,21 +12707,5 @@
   "729aee320c60dae6": "Tout masquer",
   "85e05be6a9ae3c23": "Zen",
   "9ef3a733ac26bb62": "Appels d’outils dans la discussion",
-  "8d545d54c0a9e950": "Masque les commandes, modifications et recherches lancées par les agents. Masquer les réussis garde les échecs. Zen n’affiche que les réponses finales. Les approbations, questions et erreurs s’affichent toujours.",
-  "37217296b2d03faf": "Déplacer vers un projet…",
-  "3b89afbe41e33667": "Chemin du dossier",
-  "a2b6a9bf7a33afb7": "Changer le dossier du projet",
-  "e7bd97e7e42f893c": "Choisir un dossier de travail",
-  "39db243430e8a76e": "Utiliser ce dossier",
-  "4cf9f622f256004d": "Dossier de travail introuvable",
-  "16b4c53c12aac779": "Choisir un dossier",
-  "73ec94623d406aa9": "Continuer sans projet",
-  "82bae19370780d87": "Vérifier à nouveau",
-  "498701a5b08b60f0": "Déplacer la conversation vers un projet",
-  "fcd156036dc2d6e9": "Impossible de changer l’espace de travail.",
-  "6984eaf8ef935d1e": "Déplacer la conversation",
-  "0ee67c40e79362f8": "Dossier de travail introuvable",
-  "2df76011417604dd": "Cette conversation continuera dans un dossier vide. Son historique reste ici.",
-  "9ed416604a3e6a5f": "L’historique de la conversation est conservé. Les fichiers restent dans leur dossier actuel.",
-  "6837963e9a802a65": "Dossier actuel"
+  "8d545d54c0a9e950": "Masque les commandes, modifications et recherches lancées par les agents. Masquer les réussis garde les échecs. Zen n’affiche que les réponses finales. Les approbations, questions et erreurs s’affichent toujours."
 }

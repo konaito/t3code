@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://t3.codes">
+  <a href="https://github.com/pingdotgg/t3code">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
   </a>
 </p>
@@ -9,16 +9,15 @@
 <p align="center">The open-source control plane for coding agents.</p>
 
 <p align="center">
-  <a href="https://t3.codes/download"><strong>Download</strong></a> ·
+  <a href="https://github.com/pingdotgg/t3code/releases"><strong>Download</strong></a> ·
   <a href="https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824">iOS</a> ·
   <a href="https://play.google.com/store/apps/details?id=com.t3tools.t3code">Android</a> ·
-  <a href="https://app.t3.codes">Web</a> ·
   <a href="./docs/README.md">Docs</a> ·
   <a href="https://discord.gg/jn4EGJjrvv">Discord</a>
 </p>
 
 <p align="center">
-  <a href="https://t3.codes">
+  <a href="https://github.com/pingdotgg/t3code">
     <img src="./.github/readme/hero.webp" width="100%" alt="T3 Code on desktop with a finished Claude thread, next to the phone app asking to approve a command from Codex" />
   </a>
 </p>
@@ -41,7 +40,7 @@ It works with Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kir
 
 ### Desktop app
 
-[Download T3 Code](https://t3.codes/download) for macOS, Windows, or Linux. You can also use a package manager:
+[Download T3 Code](https://github.com/pingdotgg/t3code/releases) for macOS, Windows, or Linux. You can also use a package manager:
 
 | Platform       | Command                                                              |
 | -------------- | -------------------------------------------------------------------- |
@@ -56,13 +55,13 @@ It works with Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kir
 This installs the `t3` command. Run `t3` to start the server and open the web app.
 
 ```bash
-curl -fsSL https://t3.codes/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/pingdotgg/t3code/main/scripts/install.sh | sh
 ```
 
 On Windows, in PowerShell:
 
 ```powershell
-irm https://t3.codes/install.ps1 | iex
+irm https://raw.githubusercontent.com/pingdotgg/t3code/main/scripts/install.ps1 | iex
 ```
 
 To try it once without an install, run `npx t3@latest`.

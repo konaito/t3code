@@ -88,8 +88,7 @@ Key constraints:
           "environment": [{ "name": "CLAUDE_CODE_USE_BEDROCK", "value": "1" }]
         }
       }
-    },
-    "updates": { "mode": "auto", "feedUrl": "https://updates.example.com/t3code/" }
+    }
   }
 }
 ```
@@ -113,7 +112,7 @@ When `maxRuntimeMode` is set, users cannot modify provider launch settings (`bin
 - `browserCookieImport: false`: Disables importing cookies from other browsers.
 - `previewTunnel: false`: Disables remote `localhost` tunneling and port forwarding (streams tabs instead).
 - `worktreeLayoutCommands: false`: Disables `t3.json` `worktreeLayout` `create`/`remove` commands.
-- `telemetry: false`: Disables product usage data and relay tracing for the server, desktop app, and server-opened browsers (does not control `app.t3.codes` or mobile).
+- `telemetry: false`: Accepted for compatibility. This build sends no product usage data or relay traces either way.
 
 ### Providers
 
@@ -122,9 +121,7 @@ When `maxRuntimeMode` is set, users cannot modify provider launch settings (`bin
 
 ### Updates
 
-- `mode`: `"auto"` or `"off"` (when updates are managed externally).
-- `feedUrl`: Custom update mirror matching GitHub Release layout (`latest*.yml` and installers at root; `t3-*` archives and `SHA256SUMS` under `v<version>/`).
-- `allowNightly: false`: Disables the nightly channel.
+This build never checks for or installs updates, so the `updates` section has no effect. It is still accepted so existing policies load, and `feedUrl` must still be an `https` URL.
 
 ## What a policy does not cover
 

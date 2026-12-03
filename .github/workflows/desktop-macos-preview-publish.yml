@@ -230,8 +230,9 @@ jobs:
             output="${key%%:*}"
             name="${key##*:}"
             value="$(sed -n "s/^${name}=//p" "$RUNNER_TEMP/head.env.example" | head -n 1)"
-            if [[ ! "$value" =~ ^[A-Za-z0-9._:/-]+$ ]]; then
-              echo "$name is missing or malformed in .env.example at $HEAD_SHA." >&2
+            # Empty builds without T3 Connect; .env.example ships no operator values.
+            if [[ ! "$value" =~ ^[A-Za-z0-9._:/-]*$ ]]; then
+              echo "$name is malformed in .env.example at $HEAD_SHA." >&2
               exit 1
             fi
             echo "${output}=${value}" >> "$GITHUB_OUTPUT"
@@ -303,7 +304,6 @@ jobs:
       version: ${{ needs.resolve.outputs.version }}
       ref: ${{ github.sha }}
       release_channel: preview
-      relay_client_tracing: false
       clerk_publishable_key: ${{ needs.resolve.outputs.clerk_publishable_key }}
       clerk_jwt_template: ${{ needs.resolve.outputs.clerk_jwt_template }}
       clerk_cli_oauth_client_id: ${{ needs.resolve.outputs.clerk_cli_oauth_client_id }}

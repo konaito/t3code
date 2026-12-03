@@ -529,11 +529,6 @@
         cursor: pointer;
       }
 
-      #boot-error button[aria-disabled="true"] {
-        opacity: 0.6;
-        cursor: default;
-      }
-
       #boot-error :is(button, a, summary, pre):focus-visible {
         outline: 2px solid var(--boot-error-fg);
         outline-offset: 2px;
@@ -554,12 +549,6 @@
 
       #boot-error-reload:hover {
         opacity: 0.9;
-      }
-
-      #boot-error #boot-error-update-note {
-        margin-top: 8px;
-        font-size: 12px;
-        line-height: 18px;
       }
 
       #boot-error details {

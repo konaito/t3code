@@ -1,21 +1,24 @@
-import { DEFAULT_HOSTED_APP_URL } from "@t3tools/shared/connectAuth";
 import { afterEach, expect, it, vi } from "vite-plus/test";
-
-import appleAppSiteAssociation from "../web/public/.well-known/apple-app-site-association.json";
-import assetLinks from "../web/public/.well-known/assetlinks.json";
 
 // Keep config parsing independent of local env files and build credentials.
 vi.mock("../../scripts/lib/public-config.ts", () => ({
-  loadRepoEnv: () => ({ APP_VARIANT: process.env.APP_VARIANT }),
+  loadRepoEnv: () => ({
+    APP_VARIANT: process.env.APP_VARIANT,
+    // app.config.ts copies this into process.env, where an undefined value becomes "undefined".
+    ...(process.env.T3CODE_EAS_PROJECT_ID
+      ? { T3CODE_EAS_PROJECT_ID: process.env.T3CODE_EAS_PROJECT_ID }
+      : {}),
+  }),
 }));
 
 afterEach(() => {
   vi.unstubAllEnvs();
 });
 
-async function loadConfig(variant: string | undefined) {
+async function loadConfig(variant: string | undefined, easProjectId?: string) {
   vi.resetModules();
   vi.stubEnv("APP_VARIANT", variant);
+  vi.stubEnv("T3CODE_EAS_PROJECT_ID", easProjectId);
   return (await import("./app.config.ts")).default;
 }
 
@@ -34,14 +37,24 @@ it.each([
   const config = await loadConfig(value);
   expect(config.ios?.bundleIdentifier).toBe(identifier);
   expect(config.android?.package).toBe(identifier);
-  // Copied thread links open this app only while app.t3.codes lists it.
-  const host = new URL(DEFAULT_HOSTED_APP_URL).host;
-  expect(config.ios?.associatedDomains).toContain(`applinks:${host}`);
-  expect(appleAppSiteAssociation.applinks.details[0]?.appIDs).toContain(
-    `${config.ios?.appleTeamId}.${identifier}`,
-  );
-  expect(config.android?.intentFilters?.[0]?.data).toEqual([
-    { scheme: "https", host, pathPrefix: "/threads/" },
-  ]);
-  expect(assetLinks.map((link) => link.target.package_name)).toContain(identifier);
+});
+
+it.each([undefined, "development", "preview", "production"])(
+  "contacts no hosted T3 Code service for APP_VARIANT=%j",
+  async (value) => {
+    const config = await loadConfig(value);
+    expect(JSON.stringify(config)).not.toMatch(/t3\.codes|u\.expo\.dev|d763fcb8|axiom|pingdotgg/);
+    expect(config.updates).toBeUndefined();
+    expect(config.runtimeVersion).toBeUndefined();
+    expect(config.owner).toBeUndefined();
+    expect(config.extra?.eas).toBeUndefined();
+    expect(config.extra?.observability).toBeUndefined();
+    expect(config.ios?.associatedDomains).toBeUndefined();
+    expect(config.android?.intentFilters).toBeUndefined();
+  },
+);
+
+it("passes T3CODE_EAS_PROJECT_ID to EAS builds", async () => {
+  const config = await loadConfig(undefined, " 11111111-2222-3333-4444-555555555555 ");
+  expect(config.extra?.eas).toEqual({ projectId: "11111111-2222-3333-4444-555555555555" });
 });
