@@ -2,16 +2,23 @@ import { afterEach, expect, it, vi } from "vite-plus/test";
 
 // Keep config parsing independent of local env files and build credentials.
 vi.mock("../../scripts/lib/public-config.ts", () => ({
-  loadRepoEnv: () => ({ APP_VARIANT: process.env.APP_VARIANT }),
+  loadRepoEnv: () => ({
+    APP_VARIANT: process.env.APP_VARIANT,
+    // app.config.ts copies this into process.env, where an undefined value becomes "undefined".
+    ...(process.env.T3CODE_EAS_PROJECT_ID
+      ? { T3CODE_EAS_PROJECT_ID: process.env.T3CODE_EAS_PROJECT_ID }
+      : {}),
+  }),
 }));
 
 afterEach(() => {
   vi.unstubAllEnvs();
 });
 
-async function loadConfig(variant: string | undefined) {
+async function loadConfig(variant: string | undefined, easProjectId?: string) {
   vi.resetModules();
   vi.stubEnv("APP_VARIANT", variant);
+  vi.stubEnv("T3CODE_EAS_PROJECT_ID", easProjectId);
   return (await import("./app.config.ts")).default;
 }
 
@@ -40,9 +47,14 @@ it.each([undefined, "development", "preview", "production"])(
     expect(config.updates).toBeUndefined();
     expect(config.runtimeVersion).toBeUndefined();
     expect(config.owner).toBeUndefined();
-    expect(config.extra?.eas?.projectId).toBe("00000000-0000-0000-0000-000000000000");
+    expect(config.extra?.eas).toBeUndefined();
     expect(config.extra?.observability).toBeUndefined();
     expect(config.ios?.associatedDomains).toBeUndefined();
     expect(config.android?.intentFilters).toBeUndefined();
   },
 );
+
+it("passes T3CODE_EAS_PROJECT_ID to EAS builds", async () => {
+  const config = await loadConfig(undefined, " 11111111-2222-3333-4444-555555555555 ");
+  expect(config.extra?.eas).toEqual({ projectId: "11111111-2222-3333-4444-555555555555" });
+});

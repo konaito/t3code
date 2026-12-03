@@ -5798,7 +5798,6 @@
   "53bd5713144c647c": "Branche de base",
   "1a1bbef01a4c2aaf": "Destination",
   "b6d8055f0ebe5dbc": "Stockage du client",
-  "eca8f0f5e82dca02": "Diagnostics",
   "fc4d22d805be5987": "Compte",
   "52057c74d550af7f": "Licences open source",
   "91f39260b17d267c": "Mention de licence",
@@ -7269,9 +7268,6 @@
       "t": "s"
     }
   },
-  "b769ecfb64585798": "Rapports de plantage",
-  "dc7bb245682702c3": "Envoyer les rapports de plantage",
-  "58df920ec2681250": "Quand l’app plante ou rencontre une erreur, elle envoie à l’équipe T3 Code le message d’erreur, la trace de pile, la version de l’app, ainsi que le modèle et la version du système de l’appareil. Chaque lancement envoie aussi les temps de démarrage. Les rapports portent un ID aléatoire propre à cette installation.",
   "1dd993097b000338": "Impossible d’afficher le diff",
   "9f5803fbf9c4c9f2": "Essayez de recharger la vue du diff.",
   "6303d25312581389": "Recharger le diff",
@@ -10412,7 +10408,6 @@
   "231fe0fdc5cf87a1": "redémarrer",
   "75ae5b22718a4133": "gérer les environnements",
   "45f8a509e1694a73": "version",
-  "1cccc8d7714fb9e6": "diagnostics",
   "6242a11a71a13faf": "stockage du client",
   "4f9fe492d32c6974": "cache",
   "73672a131f583005": "mentions légales",

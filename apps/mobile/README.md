@@ -130,7 +130,7 @@ The native lint task runs SwiftLint for Swift plus ktlint and detekt for Kotlin.
 
 ## EAS Builds
 
-This build has no OTA updates: `expo-updates` is not installed, so new JavaScript ships only in a new binary. To build with EAS, set `T3CODE_EAS_PROJECT_ID` to your own EAS project ID; without it the config uses the nil UUID, which keeps `expo-observe` from failing at startup.
+This build has no OTA updates: `expo-updates` is not installed, so new JavaScript ships only in a new binary. To build with EAS, set `T3CODE_EAS_PROJECT_ID` to your own EAS project ID; `eas build` needs it, and without it the config has no EAS project. The app sends no crash reports.
 
 For preview or production EAS environments, set `T3CODE_CLERK_PUBLISHABLE_KEY`,
 `T3CODE_CLERK_JWT_TEMPLATE`, and `T3CODE_RELAY_URL`

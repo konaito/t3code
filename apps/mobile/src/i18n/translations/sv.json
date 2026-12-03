@@ -5732,7 +5732,6 @@
   "53bd5713144c647c": "Basgren",
   "1a1bbef01a4c2aaf": "Mål",
   "b6d8055f0ebe5dbc": "Klientlagring",
-  "eca8f0f5e82dca02": "Diagnostik",
   "fc4d22d805be5987": "Konto",
   "52057c74d550af7f": "Licenser för öppen källkod",
   "91f39260b17d267c": "Licensmeddelande",
@@ -7171,9 +7170,6 @@
       "t": "s"
     }
   },
-  "b769ecfb64585798": "Kraschrapporter",
-  "dc7bb245682702c3": "Skicka kraschrapporter",
-  "58df920ec2681250": "När appen kraschar eller stöter på ett fel skickas felmeddelandet, stackspårningen, appversionen samt enhetsmodell och OS-version till T3 Code-teamet. Varje start skickar också starttider. Rapporterna har ett slumpmässigt id för den här installationen.",
   "1dd993097b000338": "Kunde inte visa diffen",
   "9f5803fbf9c4c9f2": "Försök läsa in diff-vyn igen.",
   "6303d25312581389": "Försök med diffen igen",
@@ -10277,7 +10273,6 @@
   "231fe0fdc5cf87a1": "starta om",
   "75ae5b22718a4133": "hantera miljöer",
   "45f8a509e1694a73": "version",
-  "1cccc8d7714fb9e6": "diagnostik",
   "6242a11a71a13faf": "klientlagring",
   "4f9fe492d32c6974": "cache",
   "73672a131f583005": "juridiskt",
