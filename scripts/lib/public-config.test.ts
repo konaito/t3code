@@ -51,6 +51,19 @@ describe("loadRepoEnv", () => {
       VITE_T3CODE_RELAY_URL: "https://ci.example.test",
     });
   });
+
+  it("does not turn tracing settings into client bundle variables", () => {
+    const env = loadRepoEnv({
+      baseEnv: {
+        T3CODE_MOBILE_OTLP_TRACES_URL: "https://traces.example.test",
+        T3CODE_RELAY_CLIENT_OTLP_TRACES_TOKEN: "token",
+      },
+      repoRoot: makeTemporaryDirectory(),
+    });
+
+    expect(env.EXPO_PUBLIC_OTLP_TRACES_URL).toBeUndefined();
+    expect(env.VITE_RELAY_OTLP_TRACES_TOKEN).toBeUndefined();
+  });
 });
 
 function makeTemporaryDirectory() {
